@@ -1,0 +1,2 @@
+file,line,data,reason
+payments.csv,10,R1006 | T007 | 2026-11-11 | 2026-11 | 220.00,duplicate payment_id (first row kept)

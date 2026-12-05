@@ -1,0 +1,9 @@
+student_id,name,classes,present,rate_pct,status
+T001,Student Alpha,4,4,100.0,OK
+T002,Student Bravo,4,3,75.0,OK
+T003,Student Charlie,4,3,75.0,OK
+T004,Student Delta,4,1,25.0,LOW
+T005,Student Echo,4,4,100.0,OK
+T006,Student Foxtrot,4,2,50.0,LOW
+T007,Student Golf,4,4,100.0,OK
+T008,Student Hotel,4,4,100.0,OK

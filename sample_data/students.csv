@@ -1,0 +1,9 @@
+student_id,name,level,monthly_fee_rm
+T001,Student Alpha,Standard 5,120.00
+T002,Student Bravo,Standard 6,140.00
+T003,Student Charlie,Form 1,160.00
+T004,Student Delta,Form 1,160.00
+T005,Student Echo,Form 2,170.00
+T006,Student Foxtrot,Form 3,190.00
+T007,Student Golf,Form 4,220.00
+T008,Student Hotel,Form 5,250.00

@@ -1,0 +1,5 @@
+student_id,name,reason
+T003,Student Charlie,owes RM 80.00
+T004,Student Delta,owes RM 160.00; low attendance 1/4
+T006,Student Foxtrot,low attendance 2/4
+T008,Student Hotel,overpaid RM 250.00 (refund or carry forward)
